@@ -5,8 +5,6 @@
 Configuración base para proyectos **Node.js + TypeScript** enfocada en **seguridad de dependencias (supply-chain)** y builds reproducibles.
 
 > ⚠️ Este setup está pensado para entornos profesionales (APIs, SaaS, producción).
-> No es el típico boilerplate básico.
-
 ---
 
 # 🧠 Principios
